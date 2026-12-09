@@ -4,7 +4,7 @@
 <title>ヰ世界情緒 1209Carat. 更新</title>
 <description>非官方：由列表頁自動產生的更新通知</description>
 <pubDate>Wed, 09 Dec 2026 12:01:02 +0000</pubDate>
-<lastBuildDate>Wed, 09 Dec 2026 12:01:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 21:15:35 +0000</lastBuildDate>
 <link>https://isekaijoucho.kamitsubaki.jp/</link>
 <atom:link href="https://sadivo.github.io/isekai-rss/feed.xml" rel="self" type="application/rss+xml" />
 <generator>isekai-rss (GitHub Actions)</generator>
@@ -111,15 +111,6 @@
 <pubDate>Thu, 26 Nov 2026 09:00:52 +0000</pubDate>
 </item>
 <item>
-<guid isPermaLink="false">https://isekaijoucho.kamitsubaki.jp/contents/1131581</guid>
-<title>[News] [重要]システムメンテナンスのお知らせ</title>
-<link>https://isekaijoucho.kamitsubaki.jp/contents/1131581</link>
-<description><![CDATA[News（頁面日期 2026-11-26）]]></description>
-<dc:creator>ヰ世界情緒</dc:creator>
-<category>News</category>
-<pubDate>Thu, 26 Nov 2026 06:00:51 +0000</pubDate>
-</item>
-<item>
 <guid isPermaLink="false">https://isekaijoucho.kamitsubaki.jp/group/42424</guid>
 <title>[Gallery] - Photo Gallery No.06 -</title>
 <link>https://isekaijoucho.kamitsubaki.jp/group/42424</link>
@@ -147,5 +138,15 @@
 <category>Movie</category>
 <pubDate>Fri, 20 Nov 2026 10:00:51 +0000</pubDate>
 <media:content url="https://dj8b9lmjd3uu7.cloudfront.net/Thumbnails/5749055631587/ea3ff7fd-9967-4997-bd7b-b79b739abf9e-1791041690639.png" medium="image" />
+</item>
+<item>
+<guid isPermaLink="false">https://isekaijoucho.kamitsubaki.jp/group/42329</guid>
+<title>[Gallery] - Photo Gallery No.05 -</title>
+<link>https://isekaijoucho.kamitsubaki.jp/group/42329</link>
+<description><![CDATA[Gallery（頁面日期 2026-11-17）<br><img src="https://isekaijoucho.kamitsubaki.jp/s3/skiyaki/uploads/photo/image/639817/small_photo_1328_57ebedbb5eb8b6d3.png" />]]></description>
+<dc:creator>ヰ世界情緒</dc:creator>
+<category>Gallery</category>
+<pubDate>Tue, 17 Nov 2026 09:00:52 +0000</pubDate>
+<media:content url="https://isekaijoucho.kamitsubaki.jp/s3/skiyaki/uploads/photo/image/639817/small_photo_1328_57ebedbb5eb8b6d3.png" medium="image" />
 </item>
 </channel></rss>
