@@ -3,11 +3,20 @@
 <channel>
 <title>ヰ世界情緒 1209Carat. 更新</title>
 <description>非官方：由列表頁自動產生的更新通知</description>
-<pubDate>Fri, 18 Dec 2026 10:01:14 +0000</pubDate>
-<lastBuildDate>Fri, 18 Dec 2026 10:01:14 +0000</lastBuildDate>
+<pubDate>Thu, 24 Dec 2026 09:00:57 +0000</pubDate>
+<lastBuildDate>Thu, 24 Dec 2026 09:00:57 +0000</lastBuildDate>
 <link>https://isekaijoucho.kamitsubaki.jp/</link>
 <atom:link href="https://sadivo.github.io/isekai-rss/feed.xml" rel="self" type="application/rss+xml" />
 <generator>isekai-rss (GitHub Actions)</generator>
+<item>
+<guid isPermaLink="false">https://isekaijoucho.kamitsubaki.jp/contents/1139049</guid>
+<title>[News] ヰ世界情緒 4th ONE-MAN LIVE 「Anima Ⅳ」最新チケット情報</title>
+<link>https://isekaijoucho.kamitsubaki.jp/contents/1139049</link>
+<description><![CDATA[News、LIVE（頁面日期 2026-12-24）]]></description>
+<dc:creator>ヰ世界情緒</dc:creator>
+<category>News</category>
+<pubDate>Thu, 24 Dec 2026 09:00:57 +0000</pubDate>
+</item>
 <item>
 <guid isPermaLink="false">https://isekaijoucho.kamitsubaki.jp/movies/135540</guid>
 <title>[Movie] もうすぐクリスマス🎄</title>
@@ -141,14 +150,5 @@
 <category>Movie</category>
 <pubDate>Fri, 27 Nov 2026 10:00:50 +0000</pubDate>
 <media:content url="https://dj8b9lmjd3uu7.cloudfront.net/Thumbnails/5749055631587/a5a70061-ad3f-46e4-8f76-3dbdbdf6a821-1791038827126.png" medium="image" />
-</item>
-<item>
-<guid isPermaLink="false">https://isekaijoucho.kamitsubaki.jp/contents/1132055</guid>
-<title>[News] 「アークナイツ：エンドフィールド」 1st Anniversary Festival 出演決定！</title>
-<link>https://isekaijoucho.kamitsubaki.jp/contents/1132055</link>
-<description><![CDATA[News、LIVE（頁面日期 2026-11-26）]]></description>
-<dc:creator>ヰ世界情緒</dc:creator>
-<category>News</category>
-<pubDate>Thu, 26 Nov 2026 10:15:34 +0000</pubDate>
 </item>
 </channel></rss>
