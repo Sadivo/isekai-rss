@@ -3,11 +3,21 @@
 <channel>
 <title>ヰ世界情緒 1209Carat. 更新</title>
 <description>非官方：由列表頁自動產生的更新通知</description>
-<pubDate>Thu, 24 Dec 2026 09:00:57 +0000</pubDate>
-<lastBuildDate>Thu, 24 Dec 2026 09:00:57 +0000</lastBuildDate>
+<pubDate>Thu, 24 Dec 2026 10:31:04 +0000</pubDate>
+<lastBuildDate>Thu, 24 Dec 2026 10:31:04 +0000</lastBuildDate>
 <link>https://isekaijoucho.kamitsubaki.jp/</link>
 <atom:link href="https://sadivo.github.io/isekai-rss/feed.xml" rel="self" type="application/rss+xml" />
 <generator>isekai-rss (GitHub Actions)</generator>
+<item>
+<guid isPermaLink="false">https://isekaijoucho.kamitsubaki.jp/movies/135653</guid>
+<title>[Movie] Merry Christmas🎅🏻🎄</title>
+<link>https://isekaijoucho.kamitsubaki.jp/movies/135653</link>
+<description><![CDATA[Movie（頁面日期 2026-12-24）<br><img src="https://dj8b9lmjd3uu7.cloudfront.net/Thumbnails/5749055631587/a1c6b4ee-24eb-4c50-977e-e90e70a461b5-1797493038469.png" />]]></description>
+<dc:creator>ヰ世界情緒</dc:creator>
+<category>Movie</category>
+<pubDate>Thu, 24 Dec 2026 10:31:04 +0000</pubDate>
+<media:content url="https://dj8b9lmjd3uu7.cloudfront.net/Thumbnails/5749055631587/a1c6b4ee-24eb-4c50-977e-e90e70a461b5-1797493038469.png" medium="image" />
+</item>
 <item>
 <guid isPermaLink="false">https://isekaijoucho.kamitsubaki.jp/contents/1139049</guid>
 <title>[News] ヰ世界情緒 4th ONE-MAN LIVE 「Anima Ⅳ」最新チケット情報</title>
@@ -140,15 +150,5 @@
 <category>Wallpaper</category>
 <pubDate>Tue, 01 Dec 2026 09:00:56 +0000</pubDate>
 <media:content url="https://isekaijoucho.kamitsubaki.jp/s3/skiyaki/uploads/photo/image/640709/small_photo_1328_74351d7c3a221f9c.png" medium="image" />
-</item>
-<item>
-<guid isPermaLink="false">https://isekaijoucho.kamitsubaki.jp/movies/133166</guid>
-<title>[Movie] ヰ世界ナイト</title>
-<link>https://isekaijoucho.kamitsubaki.jp/movies/133166</link>
-<description><![CDATA[Movie（頁面日期 2026-11-27）<br><img src="https://dj8b9lmjd3uu7.cloudfront.net/Thumbnails/5749055631587/a5a70061-ad3f-46e4-8f76-3dbdbdf6a821-1791038827126.png" />]]></description>
-<dc:creator>ヰ世界情緒</dc:creator>
-<category>Movie</category>
-<pubDate>Fri, 27 Nov 2026 10:00:50 +0000</pubDate>
-<media:content url="https://dj8b9lmjd3uu7.cloudfront.net/Thumbnails/5749055631587/a5a70061-ad3f-46e4-8f76-3dbdbdf6a821-1791038827126.png" medium="image" />
 </item>
 </channel></rss>
